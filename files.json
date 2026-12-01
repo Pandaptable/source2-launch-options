@@ -1,11 +1,11 @@
 {
     "2347771": [
-        "regex:^(?!.*(?:import_scripts|csdm)).+?\\.(dll|exe)$"
+        "regex:^(?!.*(?:import_scripts)).+?\\.(dll|exe)$"
     ],
     "373303": [
-        "regex:^(?!.*(?:import_scripts|csdm)).+?\\.(dll|exe)$"
+        "regex:^.+?\\.(dll|exe)$"
     ],
     "1422452": [
-        "regex:^(?!.*(?:import_scripts|csdm)).+?\\.(dll|exe)$"
+        "regex:^.+?\\.(dll|exe)$"
     ]
 }
