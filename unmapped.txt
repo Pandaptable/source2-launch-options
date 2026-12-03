@@ -1,1 +1,5 @@
-3157844845 dota2 game/bin/win64/engine2.dll
+2282150721 dota2 game/bin/win64/rendersystemdx11.dll
+2282150721 dota2 game/bin/win64/rendersystemempty.dll
+2282150721 dota2 game/bin/win64/rendersystemvulkan.dll
+3622071400 dota2 game/bin/win64/rendersystemvulkan.dll
+4233126710 dota2 game/bin/win64/rendersystemvulkan.dll

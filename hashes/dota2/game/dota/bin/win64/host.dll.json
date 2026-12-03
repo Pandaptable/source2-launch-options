@@ -6,8 +6,8 @@
       "method": "flag",
       "gate": "open",
       "value": false,
-      "va": "0x1800CB0F2",
-      "fn": "0x1800CAE00"
+      "va": "0x1800CB0D2",
+      "fn": "0x1800CADE0"
     },
     {
       "hash": 627688847,
@@ -15,8 +15,8 @@
       "method": "cstr",
       "gate": "locked",
       "value": true,
-      "va": "0x180024E1C",
-      "fn": "0x180024DD0"
+      "va": "0x180024DFC",
+      "fn": "0x180024DB0"
     },
     {
       "hash": 1849011768,

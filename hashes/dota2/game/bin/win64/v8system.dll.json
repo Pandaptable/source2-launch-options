@@ -6,8 +6,8 @@
       "method": "flag",
       "gate": "open",
       "value": false,
-      "va": "0x180003699",
-      "fn": "0x1800034B0"
+      "va": "0x180003679",
+      "fn": "0x180003490"
     },
     {
       "hash": 197456290,
@@ -15,8 +15,8 @@
       "method": "flag",
       "gate": "open",
       "value": false,
-      "va": "0x180004202",
-      "fn": "0x180003F10"
+      "va": "0x1800041E2",
+      "fn": "0x180003EF0"
     }
   ],
   "relations": [],

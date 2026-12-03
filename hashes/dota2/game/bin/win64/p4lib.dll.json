@@ -6,7 +6,7 @@
       "method": "flag",
       "gate": "open",
       "value": false,
-      "va": "0x180001895",
+      "va": "0x180001897",
       "fn": "0x180001840"
     },
     {
@@ -15,7 +15,7 @@
       "method": "flag",
       "gate": "locked",
       "value": false,
-      "va": "0x1800018B1",
+      "va": "0x1800018B3",
       "fn": "0x180001840"
     },
     {
@@ -24,7 +24,7 @@
       "method": "index",
       "gate": "locked",
       "value": false,
-      "va": "0x1800018D0",
+      "va": "0x1800018D2",
       "fn": "0x180001840"
     }
   ],
