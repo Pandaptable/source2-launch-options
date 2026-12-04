@@ -34,7 +34,7 @@ else
 		game="${APP_TO_GAME[$APPID]:-}"
 	fi
 	if [[ -z "$game" ]]; then
-		echo "usage: APPID=<steam app id> ./update.sh [--commit]   (730=cs2, 570=dota2, 1422450=deadlock)" >&2
+		echo "usage: APPID=<steam app id> ./update.sh [--commit, --names-only]   (730=cs2, 570=dota2, 1422450=deadlock)" >&2
 		exit 2
 	fi
 	if [[ ! -d "$OUT/game" ]]; then

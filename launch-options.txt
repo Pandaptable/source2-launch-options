@@ -708,6 +708,7 @@
 -maxluxelscale, 626357961
 -maxplayers, 3016700309
 -maxplayers_override, 1239208111
+-maxpreloadtextureres, 2282150721
 -maxtexturepoolsize_2gb, 2219828148
 -maxtextureres, 4068712167
 -maxtextureres_2gb, 915504071
@@ -1475,6 +1476,7 @@
 -vulkan_disable_khr_maintenance1, 3753892405
 -vulkan_disable_khr_maintenance2, 3281609859
 -vulkan_disable_khr_maintenance6, 1076993514
+-vulkan_disable_khr_opacity_micromap, 4233126710
 -vulkan_disable_khr_present_wait, 2777541204
 -vulkan_disable_khr_present_wait2, 1744630599
 -vulkan_disable_khr_ray_tracing_position_fetch, 164863566
@@ -1523,6 +1525,7 @@
 -vulkan_gpuav_shader_names, 2254146052
 -vulkan_ignore_ctdl_bindless_non_blocking_issues, 2915211924
 -vulkan_ignore_minspec, 4221873224
+-vulkan_inline_uniform_block_bytes_per_pool, 3622071400
 -vulkan_metal_validation, 3483772851
 -vulkan_minimal_validation, 4258264733
 -vulkan_preload_fossilize, 4213386972
